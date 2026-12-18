@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>やきゅうのうトレーニング（しょうねんやきゅう）</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+(function(){
+  function siteRoot(){var p=location.pathname;if(!/\/$/.test(p)){var last=p.split("/").pop();p=last.indexOf(".")>=0?p.slice(0,p.length-last.length):p+"/";}return p.replace(/\/(defense|rules)\/$/,"/");}
+  function go(){
+    var h=location.hash||"";
+    if(/#c=/.test(h)) location.replace(siteRoot()+"defense/"+(location.search||"")+h);
+  }
+  go();
+  window.addEventListener("hashchange",go);
+})();
+</script>
+<style>
+:root{--blue:#1d4ed8;--red:#e8452c;--ink:#10243a;--bg:#eef3f7;--card:#fff;--accent:#ffd23f;--good:#15915a}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);
+ font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans CJK JP","Noto Sans JP","Yu Gothic",Meiryo,sans-serif}
+#app{max-width:520px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;padding:16px 12px calc(18px + env(safe-area-inset-bottom));text-align:center}
+.hero{width:56px;height:56px;margin:8px auto 0;border-radius:50%;background:#fff;border:3px solid #10243a;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 #c9d4de;font-size:28px;line-height:1}
+.mascot{display:flex;align-items:center;justify-content:center;gap:6px;margin:16px auto 0}
+.mascot img{flex:none;width:112px;height:112px;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+.bubble{position:relative;margin:0;padding:10px 14px;background:#fff;border:3px solid #10243a;border-radius:18px;font-size:16px;font-weight:800;line-height:1.45;text-align:left;box-shadow:0 3px 0 #c9d4de;line-break:strict;word-break:keep-all}
+.bubble::before{content:"";position:absolute;left:-13px;top:50%;margin-top:-9px;border:9px solid transparent;border-right:11px solid #10243a;border-left:0}
+.bubble::after{content:"";position:absolute;left:-8px;top:50%;margin-top:-6px;border:6px solid transparent;border-right:8px solid #fff;border-left:0}
+h1{font-size:26px;margin:8px 0 4px;letter-spacing:.02em;line-height:1.25}
+.lead{margin:0 0 18px;font-size:13px;font-weight:700;color:#3d5167;line-height:1.5;line-break:strict;word-break:keep-all}
+.card{display:flex;align-items:center;gap:12px;width:100%;min-height:92px;border:0;border-radius:18px;background:#fff;box-shadow:0 4px 0 #b9c7d4;padding:12px 14px;text-align:left;text-decoration:none;color:var(--ink);margin:0 0 12px;font:inherit}
+.card:active{transform:translateY(2px);box-shadow:none}
+.card .lk{flex:none;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center}
+.card.rules .lk{background:#2fa26a}
+.card b{display:block;font-size:20px;line-height:1.25}
+.card small{display:block;font-size:13px;font-weight:700;color:#52667a;line-height:1.4;margin-top:3px;line-break:strict;word-break:keep-all}
+.card .go{flex:none;font-size:22px;font-weight:800;color:var(--blue)}
+.card.rules .go{color:#2fa26a}
+.rec{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;background:var(--accent);color:#5a4700;border-radius:99px;padding:2px 10px}
+.soonCard{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;border:0;border-radius:16px;background:#dfe6ed;box-shadow:0 3px 0 #c0ccd8;padding:10px 14px;text-align:left;color:#52667a;margin:4px 0 0;font:inherit;cursor:default;opacity:.95}
+.soonCard .lk{flex:none;width:42px;height:42px;border-radius:50%;background:#8796a5;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.soonCard b{display:block;font-size:16px;line-height:1.25}
+.soonCard small{display:block;font-size:12px;font-weight:700;margin-top:2px}
+.fine{font-size:12px;color:#52667a;line-height:1.55;margin:16px 0 0;font-weight:700}
+.fine a{color:#1d4ed8;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="mascot">
+    <img src="chara/ball-greet.webp" width="112" height="112" alt="ボールの こが バットを もって てを ふって いるよ" decoding="async">
+    <p class="bubble">いっしょに やきゅうを<br>おぼえよう！</p>
+  </div>
+  <h1>やきゅうのうトレーニング</h1>
+  <p class="lead">しょうがく1ねんせいから、おうちの人と いっしょに<br>しあいで どうするかを たのしく おぼえよう</p>
+
+  <a class="card rules" href="rules/">
+    <span class="lk">📘</span>
+    <span style="flex:1">
+      <b>ルールへん</b>
+      <small>きほんの ルールを、クイズで おぼえるよ</small>
+      <span class="rec">はじめてなら ここから</span>
+    </span>
+    <span class="go">▶</span>
+  </a>
+
+  <a class="card" href="defense/">
+    <span class="lk">⚾</span>
+    <span style="flex:1">
+      <b>しゅびへん</b>
+      <small id="defNote">どう うごく？を タップで かんがえるよ。どの ステージでも あそべるよ</small>
+    </span>
+    <span class="go">▶</span>
+  </a>
+
+  <div class="soonCard" aria-disabled="true">
+    <span class="lk">🏃</span>
+    <span style="flex:1">
+      <b>そうるいへん</b>
+      <small>じゅんびちゅう</small>
+    </span>
+  </div>
+
+  <p class="fine">さいしんの じょうほうは X の <a href="https://x.com/Yakyuno_tore" target="_blank" rel="noopener">@Yakyuno_tore</a> を<br>フォロー＆ つうちONで おまちください</p>
+</div>
+<script src="snd.js"></script>
+</body>
+</html>
